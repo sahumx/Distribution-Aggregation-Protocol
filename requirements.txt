@@ -1,0 +1,11 @@
+
+torch @ https://download.pytorch.org/whl/cu118/torch-2.0.0%2Bcu118-cp38-cp38-linux_x86_64.whl#sha256=1f8efaebfcbb7ec3962fd8c7c3be02c6666eff53a12043006a749d647656163e
+torchvision @ https://download.pytorch.org/whl/cu118/torchvision-0.15.0%2Bcu118-cp38-cp38-linux_x86_64.whl#sha256=03a67002cdae2f4cc8316358f0627d35e8aa1d61be4595e7c9fbea3ac16b7c00
+tqdm==4.64.1
+jupyter==1.0.0
+notebook==6.4.12
+python==3.8.13
+numpy==1.23.3
+scikit-learn==1.1.3
+scipy==1.9.1
+seaborn==0.12.0
